@@ -26,3 +26,9 @@ Active development - 2025
 ## License
 
 This project is licensed under the MIT License.
+
+## Changes - 2025-10-07
+
+- Implements core functionality for data processing
+- Minor bug fixes and improvements
+- Updated dependencies
