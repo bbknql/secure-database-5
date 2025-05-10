@@ -26,3 +26,4 @@ Active development - 2025
 ## License
 
 This project is licensed under the MIT License.
+# Patch 1759779807 - Corrects off-by-one error in pagination
